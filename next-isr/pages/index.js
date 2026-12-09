@@ -9,9 +9,7 @@ function HomePage({ dog, current }) {
       <Image src={dog.message} alt="dog" width="300" height="300" />
       <div>Generated at {current}</div>
       <div>
-        <Link href="/about">
-            <a>About</a>
-        </Link>
+        <Link href="/about">About</Link>
       </div>
     </main>
   </>
