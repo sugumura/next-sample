@@ -8,9 +8,7 @@ function HomePage({ dog }) {
       <h1>SSR HomePage</h1>
       <Image src={dog.message} alt="dog" width="300" height="300" />
       <div>
-        <Link href="/about">
-            <a>About</a>
-        </Link>
+        <Link href="/about">About</Link>
       </div>
     </main>
   </>
